@@ -1,0 +1,35 @@
+# Example modest SwarmRL PPO experiment configuration
+name: baseline_smoke
+seed: 42
+
+environment:
+  grid_width: 8
+  grid_height: 8
+  num_drones: 3
+  max_steps: 20
+
+model:
+  actor_hidden_dim: 32
+  critic_hidden_dim: 64
+  actor_lr: 0.0003
+  critic_lr: 0.001
+
+training:
+  iterations: 2
+  rollout_steps: 16
+  epochs: 2
+  minibatch_size: 8
+  gamma: 0.99
+  gae_lambda: 0.95
+  normalize_advantages: true
+  advantage_norm_eps: 1.0e-8
+  clip_epsilon: 0.2
+  value_loss_coef: 0.5
+  entropy_coef: 0.01
+  max_grad_norm: 0.5
+  shuffle: true
+
+checkpoint:
+  path: null
+  save_every_iteration: false
+  metadata: {}

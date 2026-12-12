@@ -1,0 +1,75 @@
+# Python bytecode and packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+
+# Virtual environments
+.venv/
+.venv-torch-test/
+/venv/
+/env/
+/ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
+
+# Local sensitive configuration
+*.local.yaml
+*.local.yml
+*.local.json
+*.local.toml
+
+# Testing, coverage, linting, and type-checking caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Training logs, model checkpoints, and generated datasets
+logs/
+runs/
+checkpoints/
+models/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.onnx
+data/generated/
+outputs/
+
+# Node.js and future frontend build outputs
+node_modules/
+frontend/dist/
+frontend/build/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
